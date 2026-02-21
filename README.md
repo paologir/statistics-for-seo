@@ -133,9 +133,13 @@ Alcuni script richiedono dati propri (file TSV). Consulta i commenti all'inizio 
 
 ---
 
-## Blog
+## Autore / Author
 
-Tutti gli articoli / All articles: [gironi.it/blog](https://www.gironi.it/blog/)
+**Paolo Gironi** — SEO specialist e data analyst.
+
+- Blog: [gironi.it/blog](https://www.gironi.it/blog/)
+- LinkedIn: [linkedin.com/in/paologironi](https://www.linkedin.com/in/paologironi/)
+- GitHub: [github.com/paologir](https://github.com/paologir)
 
 Il blog tratta statistica applicata alla SEO con un approccio rigoroso ma accessibile, usando R come strumento principale.
 
