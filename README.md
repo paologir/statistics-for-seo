@@ -4,6 +4,18 @@ Script R per l'analisi statistica applicata alla SEO e al web marketing. Ogni sc
 
 R scripts for statistical analysis applied to SEO and web marketing. Each script corresponds to a blog post on [Statistica e SEO](https://www.gironi.it/blog/).
 
+### Autore / Author
+
+**Paolo Gironi** — SEO specialist e data analyst.
+
+- Blog: [gironi.it/blog](https://www.gironi.it/blog/)
+- LinkedIn: [linkedin.com/in/paologironi](https://www.linkedin.com/in/paologironi/)
+- GitHub: [github.com/paologir](https://github.com/paologir)
+
+Il blog tratta statistica applicata alla SEO con un approccio rigoroso ma accessibile, usando R come strumento principale.
+
+The blog covers statistics applied to SEO with a rigorous yet accessible approach, using R as the primary tool.
+
 ---
 
 ## Struttura / Structure
@@ -130,20 +142,6 @@ Alcuni script richiedono dati propri (file TSV). Consulta i commenti all'inizio 
 3. **Inferenza**: `hypothesis-testing/` → `regression/`
 4. **Avanzato**: `bayesian/` → `time-series/`
 5. **Applicazioni SEO**: `seo-analytics/`
-
----
-
-## Autore / Author
-
-**Paolo Gironi** — SEO specialist e data analyst.
-
-- Blog: [gironi.it/blog](https://www.gironi.it/blog/)
-- LinkedIn: [linkedin.com/in/paologironi](https://www.linkedin.com/in/paologironi/)
-- GitHub: [github.com/paologir](https://github.com/paologir)
-
-Il blog tratta statistica applicata alla SEO con un approccio rigoroso ma accessibile, usando R come strumento principale.
-
-The blog covers statistics applied to SEO with a rigorous yet accessible approach, using R as the primary tool.
 
 ---
 
