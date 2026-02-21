@@ -8,84 +8,88 @@ R scripts for statistical analysis applied to SEO and web marketing. Each script
 
 ## Struttura / Structure
 
-### `probability/` — Probabilita
-| Script | Articolo / Article |
-|--------|-------------------|
-| `basic-probability.R` | [Primi passi nella probabilita](https://www.gironi.it/blog/probabilita-permutazioni-e-combinazioni/) |
-| `joint-distribution.R` | [Tabelle di contingenza e probabilita condizionata](https://www.gironi.it/blog/tabelle-di-contingenza-e-probabilita-condizionata/) |
+### `probability/` — Probabilita / Probability
+| Script | IT | EN |
+|--------|----|----|
+| `basic-probability.R` | [Primi passi nella probabilita](https://www.gironi.it/blog/probabilita-permutazioni-e-combinazioni/) | [First Steps into the World of Probability](https://www.gironi.it/blog/en/first-steps-into-the-world-of-probability-sample-space-events-permutations-and-combinations/) |
+| `joint-distribution.R` | [Tabelle di contingenza e probabilita condizionata](https://www.gironi.it/blog/tabelle-di-contingenza-e-probabilita-condizionata/) | — |
 
-### `distributions/discrete/` — Distribuzioni discrete
-| Script | Articolo / Article |
-|--------|-------------------|
-| `poisson.R` | [La distribuzione di Poisson](https://www.gironi.it/blog/la-distribuzione-di-poisson/) |
+### `distributions/discrete/` — Distribuzioni discrete / Discrete Distributions
+| Script | IT | EN |
+|--------|----|----|
+| `poisson.R` | [La distribuzione di Poisson](https://www.gironi.it/blog/la-distribuzione-di-poisson/) | — |
 
-Vedi anche gli articoli correlati:
-- [Distribuzioni discrete: la Binomiale](https://www.gironi.it/blog/distribuzioni-di-probabilita-distribuzioni-discrete-la-binomiale/)
-- [La distribuzione geometrica](https://www.gironi.it/blog/la-distribuzione-geometrica/)
-- [La distribuzione ipergeometrica](https://www.gironi.it/blog/la-distribuzione-ipergeometrica/)
-- [La distribuzione binomiale negativa](https://www.gironi.it/blog/la-distribuzione-binomiale-negativa/)
+Articoli correlati / Related articles:
+- [Distribuzioni discrete: la Binomiale](https://www.gironi.it/blog/distribuzioni-di-probabilita-distribuzioni-discrete-la-binomiale/) — EN: *coming soon*
+- [La distribuzione geometrica](https://www.gironi.it/blog/la-distribuzione-geometrica/) — EN: *coming soon*
+- [La distribuzione ipergeometrica](https://www.gironi.it/blog/la-distribuzione-ipergeometrica/) | [The Hypergeometric Distribution](https://www.gironi.it/blog/en/the-hypergeometric-distribution/)
+- [La distribuzione binomiale negativa](https://www.gironi.it/blog/la-distribuzione-binomiale-negativa/) | [The Negative Binomial Distribution](https://www.gironi.it/blog/en/the-negative-binomial-distribution-or-pascal-distribution/)
 
-### `distributions/continuous/` — Distribuzioni continue
-| Script | Articolo / Article |
-|--------|-------------------|
-| `normal-distribution.R` | [La distribuzione normale](https://www.gironi.it/blog/la-distribuzione-normale/) |
-| `normal-plot.R` | [Ti sembra normale](https://www.gironi.it/blog/ti-sembra-normale/) |
-| `beta-distribution.R` | [La distribuzione Beta spiegata semplice](https://www.gironi.it/blog/la-distribuzione-beta-spiegata-semplice/) |
+### `distributions/continuous/` — Distribuzioni continue / Continuous Distributions
+| Script | IT | EN |
+|--------|----|----|
+| `normal-distribution.R` | [La distribuzione normale](https://www.gironi.it/blog/la-distribuzione-normale/) | [The Normal Distribution](https://www.gironi.it/blog/en/the-normal-distribution/) |
+| `normal-plot.R` | [Ti sembra normale](https://www.gironi.it/blog/ti-sembra-normale/) | — |
+| `beta-distribution.R` | [La distribuzione Beta spiegata semplice](https://www.gironi.it/blog/la-distribuzione-beta-spiegata-semplice/) | [The Beta Distribution Explained Simply](https://www.gironi.it/blog/en/the-beta-distribution-explained-simply/) |
 
-### `descriptive-statistics/` — Statistica descrittiva
-| Script | Articolo / Article |
-|--------|-------------------|
-| `z-score.R` | [La distribuzione normale](https://www.gironi.it/blog/la-distribuzione-normale/) |
-| `boxplot-with-legend.R` | [Statistica descrittiva: misure di posizione](https://www.gironi.it/blog/statistica-descrittiva-misure-di-posizione/) |
-| `exploratory-data-analysis.R` | [Statistica descrittiva: misure di variabilita](https://www.gironi.it/blog/misure-di-variabilita-o-dispersione/) |
+### `descriptive-statistics/` — Statistica descrittiva / Descriptive Statistics
+| Script | IT | EN |
+|--------|----|----|
+| `z-score.R` | [La distribuzione normale](https://www.gironi.it/blog/la-distribuzione-normale/) | [The Normal Distribution](https://www.gironi.it/blog/en/the-normal-distribution/) |
+| `boxplot-with-legend.R` | [Statistica descrittiva: misure di posizione](https://www.gironi.it/blog/statistica-descrittiva-misure-di-posizione/) | [Descriptive Statistics: Measures of Position](https://www.gironi.it/blog/en/descriptive-statistics-measures-of-position-and-central-tendency/) |
+| `exploratory-data-analysis.R` | [Statistica descrittiva: misure di variabilita](https://www.gironi.it/blog/misure-di-variabilita-o-dispersione/) | — |
 
-Vedi anche:
-- [I dati: le 4 scale di misura](https://www.gironi.it/blog/i-dati-scale-di-misura/)
+Articoli correlati / Related articles:
+- [I dati: le 4 scale di misura](https://www.gironi.it/blog/i-dati-scale-di-misura/) | [The Data: The 4 Scales of Measurement](https://www.gironi.it/blog/en/the-data-the-4-scales-of-measurement/)
 
-### `hypothesis-testing/` — Test delle ipotesi
-| Script | Articolo / Article |
-|--------|-------------------|
-| `confidence-interval.R` | [Intervalli di confidenza](https://www.gironi.it/blog/intervalli-di-confidenza/) |
+### `hypothesis-testing/` — Test delle ipotesi / Hypothesis Testing
+| Script | IT | EN |
+|--------|----|----|
+| `confidence-interval.R` | [Intervalli di confidenza](https://www.gironi.it/blog/intervalli-di-confidenza/) | — |
 
-Vedi anche:
-- [Il test delle ipotesi](https://www.gironi.it/blog/il-test-delle-ipotesi/)
-- [La distribuzione t e il test delle ipotesi](https://www.gironi.it/blog/la-distribuzione-t-e-il-test-delle-ipotesi/)
-- [Il t test per due campioni](https://www.gironi.it/blog/il-t-test-per-due-campioni-testare-una-ipotesi-per-campioni-dipendenti-o-indipendenti/)
-- [Il test del chi quadrato](https://www.gironi.it/blog/il-test-del-chi-quadrato/)
-- [Test statistici parametrici e non parametrici](https://www.gironi.it/blog/test-statistici-parametrici-e-non-parametrici/)
-- [Test non parametrici: il test di Wilcoxon](https://www.gironi.it/blog/il-test-di-wilcoxon/)
-- [Guida ai Test Statistici per analisi A/B](https://www.gironi.it/blog/guida-ai-test-statistici-per-analisi-a-b/)
+Articoli correlati / Related articles:
+- [Il test delle ipotesi](https://www.gironi.it/blog/il-test-delle-ipotesi/) — EN: *coming soon*
+- [La distribuzione t e il test delle ipotesi](https://www.gironi.it/blog/la-distribuzione-t-e-il-test-delle-ipotesi/) — EN: *coming soon*
+- [Il t test per due campioni](https://www.gironi.it/blog/il-t-test-per-due-campioni-testare-una-ipotesi-per-campioni-dipendenti-o-indipendenti/) — EN: *coming soon*
+- [Il test del chi quadrato](https://www.gironi.it/blog/il-test-del-chi-quadrato/) | [The Chi-Square Test](https://www.gironi.it/blog/en/the-chi-square-test-goodness-of-fit-and-test-of-independence/)
+- [Test statistici parametrici e non parametrici](https://www.gironi.it/blog/test-statistici-parametrici-e-non-parametrici/) | [Statistical Parametric and Non-Parametric Tests](https://www.gironi.it/blog/en/statistical-parametric-and-non-parametric-tests/)
+- [Test non parametrici: il test di Wilcoxon](https://www.gironi.it/blog/il-test-di-wilcoxon/) | [Non-Parametric Tests: The Wilcoxon Test](https://www.gironi.it/blog/en/non-parametric-tests-the-wilcoxon-test-for-non-normal-data/)
+- [Guida ai Test Statistici per analisi A/B](https://www.gironi.it/blog/guida-ai-test-statistici-per-analisi-a-b/) | [Guide to Statistical Tests for A/B Analysis](https://www.gironi.it/blog/en/guide-to-statistical-tests-for-a-b-analysis/)
+- [Il Teorema del Limite Centrale](https://www.gironi.it/blog/teorema-del-limite-centrale/) | [The Central Limit Theorem](https://www.gironi.it/blog/en/central-limit-theorem/)
 
-### `regression/` — Regressione
-| Script | Articolo / Article |
-|--------|-------------------|
-| `logistic-regression.R` | [Regressione logistica](https://www.gironi.it/blog/la-regressione-logistica/) |
-| `logistic-regression-ggplot.R` | [Regressione logistica](https://www.gironi.it/blog/la-regressione-logistica/) |
+### `regression/` — Regressione / Regression
+| Script | IT | EN |
+|--------|----|----|
+| `logistic-regression.R` | [Regressione logistica](https://www.gironi.it/blog/la-regressione-logistica/) | [Logistic Regression](https://www.gironi.it/blog/en/logistic-regression-predicting-the-outcome-of-an-event/) |
+| `logistic-regression-ggplot.R` | [Regressione logistica](https://www.gironi.it/blog/la-regressione-logistica/) | [Logistic Regression](https://www.gironi.it/blog/en/logistic-regression-predicting-the-outcome-of-an-event/) |
 
-Vedi anche:
-- [Correlazione e regressione lineare](https://www.gironi.it/blog/regressione-lineare-semplice/)
-- [Regressione multipla](https://www.gironi.it/blog/regressione-multipla-spiegata-semplice/)
-- [Multicollinearita, eteroschedasticita, autocorrelazione](https://www.gironi.it/blog/multicollinearita-eteroschedasticita-autocorrelazione/)
-- [ANOVA](https://www.gironi.it/blog/lanalisi-della-varianza-anova-spiegata-semplice/)
+Articoli correlati / Related articles:
+- [Correlazione e regressione lineare](https://www.gironi.it/blog/regressione-lineare-semplice/) | [Correlation and Regression Analysis](https://www.gironi.it/blog/en/correlation-and-regression-analysis-linear-regression/)
+- [Regressione multipla](https://www.gironi.it/blog/regressione-multipla-spiegata-semplice/) | [Multiple Regression Analysis](https://www.gironi.it/blog/en/multiple-regression-analysis-explained-simply/)
+- [Multicollinearita, eteroschedasticita, autocorrelazione](https://www.gironi.it/blog/multicollinearita-eteroschedasticita-autocorrelazione/) | [Multicollinearity, Heteroscedasticity, Autocorrelation](https://www.gironi.it/blog/en/multicollinearity-heteroscedasticity-autocorrelation-three-difficult-sounding-concepts-explained-simply/)
+- [ANOVA](https://www.gironi.it/blog/lanalisi-della-varianza-anova-spiegata-semplice/) | [Analysis of Variance, ANOVA](https://www.gironi.it/blog/en/analysis-of-variance-anova-explained-simply/)
 
-### `bayesian/` — Statistica bayesiana
-| Script | Articolo / Article |
-|--------|-------------------|
-| `bayesian-updating.R` | [Statistica bayesiana: come imparare dai dati](https://www.gironi.it/blog/statistica-bayesiana/) |
-| `binomial-prior.R` | [Statistica bayesiana: come imparare dai dati](https://www.gironi.it/blog/statistica-bayesiana/) |
-| `generative-model.R` | [Statistica bayesiana: come imparare dai dati](https://www.gironi.it/blog/statistica-bayesiana/) |
-| `decision-analysis.R` | [Statistica bayesiana: come imparare dai dati](https://www.gironi.it/blog/statistica-bayesiana/) |
-| `beta-conversion-rate.R` | [La distribuzione Beta spiegata semplice](https://www.gironi.it/blog/la-distribuzione-beta-spiegata-semplice/) |
+### `bayesian/` — Statistica bayesiana / Bayesian Statistics
+| Script | IT | EN |
+|--------|----|----|
+| `bayesian-updating.R` | [Statistica bayesiana: come imparare dai dati](https://www.gironi.it/blog/statistica-bayesiana/) | — |
+| `binomial-prior.R` | [Statistica bayesiana: come imparare dai dati](https://www.gironi.it/blog/statistica-bayesiana/) | — |
+| `generative-model.R` | [Statistica bayesiana: come imparare dai dati](https://www.gironi.it/blog/statistica-bayesiana/) | — |
+| `decision-analysis.R` | [Statistica bayesiana: come imparare dai dati](https://www.gironi.it/blog/statistica-bayesiana/) | — |
+| `beta-conversion-rate.R` | [La distribuzione Beta spiegata semplice](https://www.gironi.it/blog/la-distribuzione-beta-spiegata-semplice/) | [The Beta Distribution Explained Simply](https://www.gironi.it/blog/en/the-beta-distribution-explained-simply/) |
 
-### `time-series/` — Serie temporali
-| Script | Articolo / Article |
-|--------|-------------------|
-| `decomposition-forecast.R` | Decomposizione e forecasting con Holt-Winters |
-| `moving-averages.R` | Medie mobili su dati web analytics |
+### `time-series/` — Serie temporali / Time Series
+| Script | IT | EN |
+|--------|----|----|
+| `decomposition-forecast.R` | Decomposizione e forecasting con Holt-Winters | [Time Series Analysis and Forecasting in R](https://www.gironi.it/blog/en/time-series-analysis-and-forecasting-in-r/) |
+| `moving-averages.R` | Medie mobili su dati web analytics | [Time Series Analysis and Forecasting in R](https://www.gironi.it/blog/en/time-series-analysis-and-forecasting-in-r/) |
+
+Articoli correlati / Related articles:
+- [Il Metodo Montecarlo](https://www.gironi.it/blog/il-metodo-montecarlo/) | [The Monte Carlo Method](https://www.gironi.it/blog/en/the-monte-carlo-method-explained-simply-with-real-world-applications/)
 
 ### `seo-analytics/` — SEO e Web Analytics
-| Script | Articolo / Article |
-|--------|-------------------|
+| Script | Descrizione / Description |
+|--------|--------------------------|
 | `google-search-console.R` | Analisi dati Google Search Console con R |
 | `google-trends-analysis.R` | Analisi Google Trends con R |
 | `correlation-spend-goals.R` | Correlazione tra spesa pubblicitaria e obiettivi |
@@ -131,9 +135,11 @@ Alcuni script richiedono dati propri (file TSV). Consulta i commenti all'inizio 
 
 ## Blog
 
-Tutti gli articoli: [gironi.it/blog](https://www.gironi.it/blog/)
+Tutti gli articoli / All articles: [gironi.it/blog](https://www.gironi.it/blog/)
 
 Il blog tratta statistica applicata alla SEO con un approccio rigoroso ma accessibile, usando R come strumento principale.
+
+The blog covers statistics applied to SEO with a rigorous yet accessible approach, using R as the primary tool.
 
 ---
 
