@@ -1,0 +1,13 @@
+# Data files (add your own data locally)
+data/
+*.tsv
+*.csv
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS files
+.DS_Store
+Thumbs.db
